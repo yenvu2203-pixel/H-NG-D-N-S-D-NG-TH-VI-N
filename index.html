@@ -22,7 +22,20 @@ ul,ol{padding-left:23px;margin:8px 0}.shot{width:100%;height:auto;display:block;
 .card b{color:#22558c}.tag{display:inline-block;background:#fff3c8;color:#805e00;border-radius:20px;padding:3px 10px;font-size:13px}
 .notice{background:#fff8e7;border-left:5px solid #e2ad2e;padding:14px 17px;border-radius:8px}
 footer{text-align:center;color:#62748b;padding:24px 10px}
-@media(max-width:700px){.grid{grid-template-columns:1fr}.lead,.panel{padding:16px}nav{position:static}header{width:100%;margin:0 auto;border-width:3px;border-radius:0}header .banner{aspect-ratio:1164/338;object-fit:cover}}
+
+.qr-section{background:linear-gradient(135deg,#f2f8f5 0%,#fff 48%,#fff8ed 100%);border:1px solid #d9e8df}
+.qr-intro{text-align:center;color:#56736d;margin:0 auto 18px;max-width:720px}
+.qr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.qr-card{background:#fff;border:1px solid #dce9e2;border-radius:16px;padding:18px 14px;text-align:center;box-shadow:0 5px 16px #315b4b12}
+.qr-card h3{margin:8px 0 5px;color:#397b7b;font-size:18px}
+.qr-card p{font-size:14px;color:#64766f;margin:4px 0 12px}
+.qr-card img{width:min(100%,220px);aspect-ratio:1;object-fit:contain;background:#fff;padding:8px;border:1px solid #e5eee9;border-radius:12px}
+.qr-card a.qr-link{display:inline-block;margin-top:10px;color:#2c7775;font-weight:bold;text-decoration:none;border:1px solid #a8cebf;border-radius:20px;padding:6px 13px}
+.qr-card a.qr-link:hover{background:#edf8f2}
+.qr-tip{text-align:center;margin:18px 0 0;color:#657a72;font-size:13px}
+@media(max-width:800px){.qr-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.qr-grid{grid-template-columns:1fr}.qr-card img{width:210px}}
+\n@media(max-width:700px){.grid{grid-template-columns:1fr}.lead,.panel{padding:16px}nav{position:static}header{width:100%;margin:0 auto;border-width:3px;border-radius:0}header .banner{aspect-ratio:1164/338;object-fit:cover}}
 @media print{body{background:white}.panel,.lead{box-shadow:none;border:1px solid #ddd}nav{display:none}}
 </style></head><body>
 <header aria-label="Banner Thư viện điện tử Trường Tiểu học Lê Hồng Phong">
@@ -78,5 +91,31 @@ Thư viện điện tử Trường Tiểu học Lê Hồng Phong hỗ trợ bạ
 <ul><li>Địa chỉ: Điện Bàn.</li><li>Điện thoại: 02353 843 758.</li><li>Email: lhpdban@gmail.com.</li><li>Website: <a href="https://thlehongphong.thuvien.edu.vn">thlehongphong.thuvien.edu.vn</a>.</li></ul>
 <p class="notice">Bạn đọc nên chọn tài liệu phù hợp với lứa tuổi và mục đích học tập. Khi cần hỗ trợ, vui lòng liên hệ giáo viên hoặc nhân viên thư viện.</p>
 </section>
-<footer><b>THƯ VIỆN ĐIỆN TỬ – TRƯỜNG TIỂU HỌC LÊ HỒNG PHONG</b><br>Lan tỏa văn hóa đọc – Kết nối tri thức – Chắp cánh ước mơ</footer>
+
+<section class="panel qr-section" id="qrcodes">
+  <h2 style="text-align:center"><span class="n">7</span>Mã QR truy cập nhanh</h2>
+  <p class="qr-intro">Bạn đọc có thể dùng camera điện thoại hoặc ứng dụng quét mã QR để mở nhanh các trang thông tin của Thư viện Trường Tiểu học Lê Hồng Phong.</p>
+  <div class="qr-grid">
+    <article class="qr-card">
+      <img src="https://quickchart.io/qr?size=320&margin=2&dark=4f8f90&light=ffffff&text=https%3A%2F%2Fyenvu2203-pixel.github.io%2FH-NG-D-N-S-D-NG-TH-VI-N%2F" alt="Mã QR hướng dẫn sử dụng thư viện số" loading="lazy">
+      <h3>Hướng dẫn sử dụng thư viện số</h3>
+      <p>Xem các bước tra cứu và sử dụng thư viện điện tử.</p>
+      <a class="qr-link" href="https://yenvu2203-pixel.github.io/H-NG-D-N-S-D-NG-TH-VI-N/" target="_blank" rel="noopener">Mở hướng dẫn</a>
+    </article>
+    <article class="qr-card">
+      <img src="https://quickchart.io/qr?size=320&margin=2&dark=4f8f90&light=ffffff&text=https%3A%2F%2Fkimhien0898420046-cmyk.github.io%2FTu-sach-Ho-Chi-Minh%2F%23" alt="Mã QR Tủ sách Hồ Chí Minh" loading="lazy">
+      <h3>Tủ sách Hồ Chí Minh</h3>
+      <p>Truy cập kho tài liệu và nội dung về Bác Hồ.</p>
+      <a class="qr-link" href="https://kimhien0898420046-cmyk.github.io/Tu-sach-Ho-Chi-Minh/#" target="_blank" rel="noopener">Mở tủ sách</a>
+    </article>
+    <article class="qr-card">
+      <img src="https://quickchart.io/qr?size=320&margin=2&dark=4f8f90&light=ffffff&text=https%3A%2F%2Fthlehongphong.thuvien.edu.vn" alt="Mã QR Thư viện điện tử" loading="lazy">
+      <h3>Thư viện điện tử</h3>
+      <p>Truy cập cổng thư viện điện tử của nhà trường.</p>
+      <a class="qr-link" href="https://thlehongphong.thuvien.edu.vn" target="_blank" rel="noopener">Mở thư viện</a>
+    </article>
+  </div>
+  <p class="qr-tip">Mẹo: Đưa camera điện thoại hướng vào mã QR, sau đó chạm vào đường liên kết hiện ra để truy cập.</p>
+</section>
+\n<footer><b>THƯ VIỆN ĐIỆN TỬ – TRƯỜNG TIỂU HỌC LÊ HỒNG PHONG</b><br>Lan tỏa văn hóa đọc – Kết nối tri thức – Chắp cánh ước mơ</footer>
 </main></body></html>
